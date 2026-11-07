@@ -2,7 +2,7 @@ name: Auto Build libpathrs (Self hosted)
 
 on:
   schedule:
-    - cron: '0 16 * * *'
+    - cron: '5 13 * * *'
   workflow_dispatch:
 
 env:
